@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VOIDLINE is a training companion for Concept2 RowErg, SkiErg and BikeErg athletes.">
+  <meta name="theme-color" content="#090d14">
+  <title>VOIDLINE — Train with intent</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090d14;--panel:#141b25;--line:#273344;--text:#f3f6fb;--muted:#a8b3c2;--blue:#19a5f5;--cyan:#71d8e8}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#10243a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}.brand{font-weight:900;letter-spacing:.18em;font-size:1.05rem}.brand span{color:var(--blue)}nav{display:flex;gap:24px;font-size:.94rem}
+    .hero{padding:100px 0 82px;max-width:820px}.eyebrow{color:var(--cyan);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(3rem,8vw,6.4rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 24px}.hero h1 span{color:var(--blue)}.lead{font-size:clamp(1.08rem,2.2vw,1.35rem);color:var(--muted);max-width:690px}.pill{display:inline-flex;align-items:center;border:1px solid #31506b;background:#102235;border-radius:999px;padding:8px 14px;color:#b9eaff;font-size:.85rem;margin-top:24px}
+    .section{padding:30px 0 76px}.section h2{font-size:1.9rem;letter-spacing:-.035em;margin:0 0 12px}.section-intro{color:var(--muted);max-width:700px;margin:0 0 28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#182330,#111720);border:1px solid var(--line);border-radius:18px;padding:24px;min-height:180px}.card .symbol{font-size:1.35rem;color:var(--blue)}.card h3{margin:12px 0 6px;font-size:1.12rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .machines{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.machines span{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#111a25;color:#dce5ef;font-weight:700}
+    .notice{border:1px solid #3a526c;background:#101d2a;border-radius:16px;padding:20px 22px;color:var(--muted);margin-top:30px}.notice strong{color:var(--text)}
+    footer{border-top:1px solid #ffffff18;padding:28px 0 42px;color:var(--muted);font-size:.9rem}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:76px 0 58px}nav{gap:14px;font-size:.88rem}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="VOIDLINE home">VOID<span>LINE</span></a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#machines">Machines</a><a href="/privacy.html">Privacy</a></nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Training, measured</div>
+      <h1>Train with<br><span>intent.</span></h1>
+      <p class="lead">VOIDLINE is a training companion for Concept2 athletes. Build sessions, connect to your machine, review every interval and keep your training history in one place.</p>
+      <div class="pill">Android app · In development</div>
+    </section>
+    <section class="section" id="features">
+      <h2>Every session tells a story.</h2>
+      <p class="section-intro">A focused training workspace for planning, recording and understanding your work — from a single effort to a structured interval session.</p>
+      <div class="grid">
+        <article class="card"><div class="symbol">◉</div><h3>Live workout data</h3><p>Connect with a compatible Concept2 PM5 and follow workout metrics while you train.</p></article>
+        <article class="card"><div class="symbol">▤</div><h3>Logbook and intervals</h3><p>Review completed sessions, interval breakdowns, notes and training history.</p></article>
+        <article class="card"><div class="symbol">▦</div><h3>Plan your training</h3><p>Organise upcoming sessions, see your training calendar and follow consistency over time.</p></article>
+        <article class="card"><div class="symbol">↗</div><h3>Personal bests</h3><p>Track distance-specific best performances and see how your training develops.</p></article>
+        <article class="card"><div class="symbol">⚙</div><h3>Your preferences</h3><p>Keep machine-specific units and app preferences together in your athlete profile.</p></article>
+        <article class="card"><div class="symbol">☁</div><h3>Cloud backup in development</h3><p>Cross-device backup is being developed. The final service and data handling will be described here before release.</p></article>
+      </div>
+      <div class="machines" id="machines"><span>RowErg</span><span>SkiErg</span><span>BikeErg</span></div>
+      <div class="notice"><strong>Pre-release notice</strong><br>VOIDLINE is actively being developed. Features, supported devices and cloud-sync behaviour may change before a public release. This site will be updated as features become available.</div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>© 2026 VOIDLINE</span><span><a href="/privacy.html">Privacy policy</a> · <a href="https://github.com/mnhg/mnhg.github.io">Project repository</a></span></div></footer>
+</body>
+</html>
