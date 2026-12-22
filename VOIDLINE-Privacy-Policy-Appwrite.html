@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VOIDLINE privacy policy: how account, workout and backup information is handled.">
+  <meta name="theme-color" content="#090d14">
+  <title>Privacy Policy — VOIDLINE</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090d14;--panel:#141b25;--line:#273344;--text:#f3f6fb;--muted:#a8b3c2;--blue:#19a5f5;--cyan:#71d8e8}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#10243a 0,transparent 40%),var(--bg);color:var(--text);font:16px/1.72 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    a{color:var(--cyan)}.wrap{width:min(880px,calc(100% - 40px));margin:auto}header{height:84px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14}.brand{font-weight:900;letter-spacing:.18em;text-decoration:none;color:var(--text)}.brand span{color:var(--blue)}
+    main{padding:60px 0 90px}h1{font-size:clamp(2.5rem,6vw,4.2rem);letter-spacing:-.055em;line-height:1.05;margin:0 0 12px}.updated{color:var(--muted);margin-bottom:36px}.intro{background:#101d2a;border:1px solid #314b63;border-radius:14px;padding:18px 20px;color:#d4e4f2;margin-bottom:32px}h2{font-size:1.35rem;margin:34px 0 8px;letter-spacing:-.02em}p,li{color:#c0cad6}ul{padding-left:24px}code{overflow-wrap:anywhere;color:#b9eaff}footer{border-top:1px solid #ffffff18;padding:26px 0 40px;color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body>
+  <header class="wrap"><a class="brand" href="/">VOID<span>LINE</span></a><a href="/">Home</a></header>
+  <main class="wrap">
+    <h1>Privacy policy</h1>
+    <div class="updated">Last updated: 23 December 2026 · Pre-release application</div>
+    <div class="intro"><strong>About this policy.</strong> This policy describes the information VOIDLINE is designed to use as its Android training app and cloud-backup features are developed. The app is in pre-release development; the policy and in-app disclosures will be updated before a public release to reflect the exact features and services in that release.</div>
+
+    <h2>1. About VOIDLINE</h2>
+    <p>VOIDLINE is an Android training companion for Concept2 RowErg, SkiErg and BikeErg athletes. It is designed to help people connect to compatible performance monitors, record workouts, review training history, plan sessions and view performance statistics.</p>
+
+    <h2>2. Information the app may use</h2>
+    <p>Depending on the features enabled in the installed version, VOIDLINE may process:</p>
+    <ul>
+      <li><strong>Account information:</strong> Google account identifier, name and email address used to sign in.</li>
+      <li><strong>Workout information:</strong> workout date and duration, distance, pace, cadence, stroke or revolution counts, interval and split data, and compatible PM5 performance samples.</li>
+      <li><strong>Training information:</strong> workout titles and descriptions, saved workout designs, calendar plans, training streaks and personal-best calculations.</li>
+      <li><strong>App preferences:</strong> machine selection, units, display preferences and other settings.</li>
+      <li><strong>Connection information:</strong> information needed to connect to a compatible performance monitor over Bluetooth. The app does not need access to unrelated files or contacts to record a workout.</li>
+    </ul>
+
+    <h2>3. Google sign-in and Appwrite cloud services</h2>
+    <p>VOIDLINE uses Google's native sign-in flow to let you choose a Google Account. Google issues an identity token, which VOIDLINE sends to Appwrite to create an authenticated app session. VOIDLINE receives an Appwrite account identifier and basic profile details such as your name and email address. The app does not request general access to your Google Drive files.</p>
+    <p>When cloud sync is available, VOIDLINE stores a compressed backup in a private Appwrite Storage bucket and a small backup index in Appwrite TablesDB. The backup can contain workout history and PM5 samples, workout titles and descriptions, saved workout designs, planned calendar sessions, settings, dashboard layouts and related training statistics.</p>
+    <p>The Appwrite project is configured in the Sydney region. Access is intended to be restricted to the signed-in account that owns each backup. Appwrite processes account and backup data as a service provider under its own terms and privacy information.</p>
+    <p><strong>Development status:</strong> Appwrite cloud sync is being introduced in pre-release builds. A backup should only be treated as complete after VOIDLINE reports that cloud sync succeeded. Local workout data remains on the device and can be used while offline.</p>
+
+    <h2>4. Local storage and previous test builds</h2>
+    <p>VOIDLINE stores workout records and settings locally on your device so the app can be used when an internet connection is unavailable. Earlier pre-release versions also experimented with Firebase for authentication and cloud sync. The current Appwrite-enabled build uses Appwrite for active sign-in and cloud backup. Existing Firebase data from older test builds is not automatically deleted when you move to an Appwrite-enabled build.</p>
+
+    <h2>5. How information is used</h2>
+    <p>Information is used to provide app functions: sign-in, connect to a compatible performance monitor, record and display workouts, calculate training statistics, save preferences, and—when enabled—back up and restore your VOIDLINE data. VOIDLINE does not sell personal information or use workout information to serve third-party advertising.</p>
+
+    <h2>6. Sharing and service providers</h2>
+    <p>VOIDLINE does not make your private workout history public. Google processes the sign-in request and Appwrite processes account sessions, backup index data and private backup files. Information is not shared with other parties except as needed to provide the service, to comply with law, or with your direction.</p>
+
+    <h2>7. Retention and deletion</h2>
+    <p>Workout information stored locally remains on your device until it is removed from the app or the app's data is cleared. Cloud copies remain in the Appwrite project until deleted. Logging out does not delete your cloud backup, and removing VOIDLINE from a device does not delete cloud data.</p>
+    <p>You can revoke VOIDLINE's Google sign-in connection from your Google Account security settings. To request deletion of cloud account data or backups during this pre-release period, contact the developer using the email address shown on the app's sign-in consent screen. Revoking Google sign-in by itself may not delete data already held by Appwrite.</p>
+
+    <h2>8. Security</h2>
+    <p>VOIDLINE uses Google Credential Manager for sign-in, Appwrite user-scoped permissions for cloud backup access and encrypted HTTPS connections when communicating with cloud services. No method of electronic storage or transmission is completely secure, and users should keep their devices and Google accounts protected.</p>
+
+    <h2>9. Children's privacy</h2>
+    <p>VOIDLINE is a general fitness application and is not designed to knowingly collect personal information from children under 13. If you believe a child has provided personal information, contact the developer using the contact information displayed on the app's Google consent screen.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>This policy may be updated as VOIDLINE develops. The latest version will be published at this URL, with the revised date shown at the top. Material changes will also be reflected in the app where appropriate.</p>
+
+    <h2>11. Contact</h2>
+    <p>For privacy questions or requests, contact the developer using the email address shown on the VOIDLINE Google sign-in consent screen.</p>
+  </main>
+  <footer><div class="wrap">© 2026 VOIDLINE · <a href="/">Back to home</a></div></footer>
+</body>
+</html>
